@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IT Department Services</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: #f8fafc;
+      color: #1f2937;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 40px;
+      font-weight: 600;
+    }
+
+
+    .services-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+
+    .service-card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 28px 24px;
+      text-align: center;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+      position: relative;
+    }
+
+
+    .service-card:hover {
+      transform: translateY(-6px) scale(1.03);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+    }
+
+
+    .service-icon {
+      font-size: 40px;
+      margin-bottom: 16px;
+      color: #334155;
+      transition: color 0.3s ease;
+    }
+
+
+    .service-card:hover .service-icon {
+      color: #2563eb;
+    }
+
+
+    .service-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+
+    .service-desc {
+      font-size: 0.9rem;
+      color: #475569;
+      line-height: 1.4;
+      opacity: 0;
+      max-height: 0;
+      transition: opacity 0.3s ease, max-height 0.3s ease;
+    }
+
+
+    .service-card:hover .service-desc {
+      opacity: 1;
+      max-height: 120px;
+    }
+
+
+    .hint {
+      font-size: 0.7rem;
+      color: #94a3b8;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+
+  <h1>Our IT Services</h1>
+
+
+  <div class="services-grid">
+
+
+    <div class="service-card">
+      <div class="service-icon">🛠️</div>
+      <div class="service-title">IT Support</div>
+      <div class="service-desc">Responsive day‑to‑day technical support ensuring systems run smoothly and users stay productive.</div>
+      <div class="hint">Hover for details</div>
+    </div>
+
+
+    <div class="service-card">
+      <div class="service-icon">💻</div>
+      <div class="service-title">Laptop Repair</div>
+      <div class="service-desc">Diagnosis and repair of hardware and software issues to extend device life and performance.</div>
+      <div class="hint">Hover for details</div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🌐</div>
+      <div class="service-title">Network Solutions</div>
+      <div class="service-desc">Design, implementation, and management of secure and reliable network infrastructure.</div>
+      <div class="hint">Hover for details</div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">⚙️</div>
+      <div class="service-title">Digital Foundation & Productivity</div>
+      <div class="service-desc">Optimising digital tools and platforms to enhance collaboration, efficiency, and workflow.</div>
+      <div class="hint">Hover for details</div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🔐</div>
+      <div class="service-title">VPN & HSCN</div>
+      <div class="service-desc">Secure remote access and NHS‑compliant connectivity to protect sensitive data.</div>
+      <div class="hint">Hover for details</div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">📞</div>
+      <div class="service-title">Telephony Solutions</div>
+      <div class="service-desc">Modern, resilient voice and unified communications solutions tailored to business needs.</div>
+      <div class="hint">Hover for details</div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🎓</div>
+      <div class="service-title">Training Support</div>
+      <div class="service-desc">User‑focused training to improve digital confidence and adoption of IT systems.</div>
+      <div class="hint">Hover for details</div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🤝</div>
+      <div class="service-title">Support Consulting</div>
+      <div class="service-desc">Expert guidance to align IT strategy with organisational goals and service improvement.</div>
+      <div class="hint">Hover for details</div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🖥️</div>
+      <div class="service-title">IT Hardware</div>
+      <div class="service-desc">Supply, configuration, and lifecycle management of reliable IT equipment.</div>
+      <div class="hint">Hover for details</div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🔄</div>
+      <div class="service-title">Disaster Recovery</div>
+      <div class="service-desc">Robust backup and recovery solutions to ensure business continuity during incidents.</div>
+      <div class="hint">Hover for details</div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🧩</div>
+      <div class="service-title">Managed IT Support Services</div>
+      <div class="service-desc">Proactive monitoring and management to minimise downtime and reduce risk.</div>
+      <div class="hint">Hover for details</div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">☁️</div>
+      <div class="service-title">Cloud Solutions</div>
+      <div class="service-desc">Scalable, secure cloud services enabling flexibility, resilience, and cost efficiency.</div>
+      <div class="hint">Hover for details</div>
+    </div>
+
+  </div>
+
+</body>
